@@ -1,5 +1,10 @@
 # Reqistry
 
+> **Earlier Android source snapshot.** Newer development of the same app continues in [reqistry/reqistry-app](https://github.com/reqistry/reqistry-app). Use that repository for current setup, releases, code contributions and [app issue reports](https://github.com/reqistry/reqistry-app/issues).
+>
+> Explore the current catalog at [reqistry.dev](https://reqistry.dev/) and see the [REST API reference](https://docs.reqistry.dev/api/overview). This repository remains available for reference.
+
+
 > **API intelligence for builders and agents.**
 >
 > Find the right API. Give your agents the right tools.
@@ -39,7 +44,9 @@ Reqistry is an API intelligence platform that helps developers and AI agents dis
 
 > The app is a pure client. The catalog and intelligence backend live outside this repository; the platform also includes web, machine API, and MCP surfaces as part of the broader Reqistry product.
 
-## Getting Started
+## Historical setup
+
+These instructions are for this older source checkout. For current development, use the setup instructions in [reqistry/reqistry-app](https://github.com/reqistry/reqistry-app).
 
 ### Prerequisites
 
@@ -50,8 +57,8 @@ Reqistry is an API intelligence platform that helps developers and AI agents dis
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/API-Scout-App/api-scout-app.git
-   cd api-scout-app
+   git clone https://github.com/anasfik/public-apis-mobile-client.git
+   cd public-apis-mobile-client
    ```
 
 2. Install dependencies:
@@ -114,4 +121,4 @@ flutter test      # unit & widget tests
 
 ## Contributing
 
-Contributions of any kind are welcome — bug reports, feature ideas, design improvements, or code. Open an issue or a pull request.
+For current bug reports, feature ideas, design improvements, and code contributions, use [reqistry/reqistry-app](https://github.com/reqistry/reqistry-app). This earlier snapshot has no root LICENSE file; clarify reuse or redistribution permission with the maintainer before adopting the code.
